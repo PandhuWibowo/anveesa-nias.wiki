@@ -34,7 +34,7 @@ This is the most important path in the product, and it's where the most serious 
 | # | Finding | Issue |
 |---|---|---|
 | 13 | Compiled binary `server/nias` (19 MB) is committed to git. | #247 |
-| 14 | README and `.env.example` describe SQLite as the internal DB, but `config.go` rejects it. Following the README makes the server fail to start. | #248 |
+| 14 | `.env.example` set `DB_PATH=data.db`, which nothing reads, and had no `DB_DRIVER`, so the driver defaulted to `postgres` and the server refused to start ("DATABASE_URL is required"). SQLite itself works. *Fixed in `.env.example`.* | #248 |
 | 15 | `npm run lint` and `make lint` call ESLint, but ESLint and Prettier are **not** in `devDependencies` and have no config files. Linting is effectively broken. | #252 |
 | 16 | CI only runs `go test ./...` and `npm run build`. No `go vet`, `-race`, `govulncheck` or npm audit. | #252 |
 | 17 | `web/` has both `bun.lock` and `package-lock.json`, plus another `package-lock.json` at the root. They have already drifted once (commit `abb2cc3`). | #253 |

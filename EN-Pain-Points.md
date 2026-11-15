@@ -15,7 +15,7 @@ Grouped by who feels them.
 
 ## Operators (deploying and running Nias)
 
-- **The README is misleading.** Following the SQLite instructions makes the server fail to start (#248).
+- **The sample config didn't start.** `.env.example` used a `DB_PATH` setting nothing reads, so copying it made the server fail to start (#248, now fixed).
 - **No horizontal scaling.** Two replicas means backups and scheduled queries run twice, and transactions break when a request lands on another replica (#270).
 - **No metrics or probes.** No `/metrics`, `/livez`, `/readyz` for Nias itself, and no Helm chart yet (#266, #271).
 - **The encryption key can't be rotated.** If `NIAS_ENCRYPTION_KEY` leaks, the only way out is re-entering every credential (#272).

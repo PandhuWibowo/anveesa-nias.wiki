@@ -17,7 +17,7 @@ make dev                # 后端 :8080 + 前端 :5173
 
 ## 需要注意的陷阱
 
-- **不要使用 `DB_DRIVER=sqlite`**，尽管 README 提到了它。配置校验只接受 `postgres` 和 `mysql`（#248）。
+- **内部数据库可以是 `sqlite`、`postgres` 或 `mysql`。** 默认的 `.env.example` 使用 SQLite（`DATABASE_URL=data.db`），这是最快的上手方式。
 - **`npm run lint` 目前不可用**，因为 ESLint 不在 `devDependencies` 中（#252）。暂时请用 `npm run type-check`。
 - **`web/` 中有两个 lockfile。** CI 使用 `npm ci`，所以请更新 `package-lock.json`（#253）。
 - **迁移**：新表/新列以幂等语句（`IF NOT EXISTS`）的形式加在 `server/db/db.go` 中。确保重复执行是安全的。

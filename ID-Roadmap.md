@@ -27,7 +27,7 @@ Target: kontributor bisa bekerja cepat tanpa takut merusak.
 | Issue | Judul |
 |---|---|
 | #247 | Hapus binary 19 MB dari repo |
-| #248 | Perbaiki dokumentasi SQLite |
+| #248 | Perbaiki `.env.example` agar langsung bisa start (selesai) |
 | #252 | CI: vet, lint, race, govulncheck |
 | #253 | Satu package manager JS |
 | #254 | Tes frontend (Vitest) |

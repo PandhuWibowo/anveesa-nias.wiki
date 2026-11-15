@@ -9,7 +9,7 @@
 flowchart LR
   B[Browser<br/>Vue 3 SPA] -->|HTTPS + JWT| S[Nias server<br/>Go net/http]
   B -->|WebSocket ?token=| S
-  S --> IDB[(Internal DB<br/>Postgres / MySQL)]
+  S --> IDB[(Internal DB<br/>SQLite / Postgres / MySQL)]
   S --> C[(Cache<br/>Memory / Redis)]
   S -->|pool koneksi| UDB[(Database pengguna<br/>PG, MySQL, MSSQL, ...)]
   S -->|SSH tunnel| UDB
@@ -25,7 +25,7 @@ Satu binary Go menyajikan API **dan** file statis SPA (`web/dist`). Tidak ada se
 | Bagian | Isi |
 |---|---|
 | `main.go` | `main()`, `registerRoutes()`, helper. ±2.200 baris, hampir semuanya registrasi route. Router `http.ServeMux` stdlib. |
-| `config/config.go` | Semua konfigurasi dari env var. `DB_DRIVER` hanya `postgres` atau `mysql`. |
+| `config/config.go` | Semua konfigurasi dari env var. `DB_DRIVER` menerima `sqlite`, `postgres`, atau `mysql`. |
 | `db/db.go` | Koneksi internal DB, ±180 statement `CREATE TABLE IF NOT EXISTS` / `ALTER TABLE` yang dijalankan tiap boot, seed role dan admin. Variabel global `db.DB`. |
 | `handlers/` | Satu file per fitur, setiap handler adalah fungsi yang mengembalikan `http.HandlerFunc`. File terbesar: `docker.go` (112 KB), `backup.go` (100 KB), `workflow_approval.go` (57 KB), `mongodb.go` (58 KB). |
 | `middleware/` | `InjectUserContext` (JWT → context), `RequireAppPermission` / `RequireAnyAppPermission`, `RequireDbPermission`, CORS, security headers, recovery, rate limiter, enforcement MFA. |
@@ -95,5 +95,5 @@ Library utama: Vue 3.5, Vue Router 5, Vite 8, CodeMirror 6, Monaco (dipakai di s
 ## Deploy
 
 - `Dockerfile` multi-stage, plus banyak varian compose di `deploy/compose/` (dev, prod, postgres, RDS MySQL/Postgres, Kafka, Cassandra).
-- Konfigurasi minimum: `DATABASE_URL`, `DB_DRIVER`, `JWT_SECRET` (≥32 karakter), `NIAS_ENCRYPTION_KEY` (tepat 32 karakter). `make secrets` membuatkan nilainya.
+- Konfigurasi minimum: `DB_DRIVER` + `DATABASE_URL` (SQLite cukup untuk mencoba), `JWT_SECRET` (≥32 karakter), `NIAS_ENCRYPTION_KEY` (tepat 32 karakter). `make secrets` membuatkan nilainya.
 - Belum ada Helm chart, belum ada endpoint `/metrics`, `/livez`, `/readyz` untuk Nias sendiri.

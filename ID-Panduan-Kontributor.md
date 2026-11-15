@@ -17,7 +17,7 @@ Butuh database internal cepat? `deploy/compose/docker-compose.dev-postgres.yml` 
 
 ## Jebakan yang perlu diketahui
 
-- **Jangan pakai `DB_DRIVER=sqlite`** meskipun README menyebutnya. Validator config hanya menerima `postgres` dan `mysql` (#248).
+- **Database internal bisa `sqlite`, `postgres`, atau `mysql`.** `.env.example` bawaan memakai SQLite (`DATABASE_URL=data.db`), cara tercepat untuk mulai.
 - **`npm run lint` belum jalan** karena ESLint belum ada di `devDependencies` (#252). Pakai `npm run type-check` untuk sementara.
 - **Ada dua lockfile** di `web/`. CI memakai `npm ci`, jadi perbarui `package-lock.json` (#253).
 - **Migrasi**: tabel/kolom baru ditambahkan di `server/db/db.go` sebagai statement idempoten (`IF NOT EXISTS`). Pastikan aman dijalankan berulang kali.

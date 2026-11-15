@@ -9,7 +9,7 @@
 flowchart LR
   B[浏览器<br/>Vue 3 SPA] -->|HTTPS + JWT| S[Nias 服务<br/>Go net/http]
   B -->|WebSocket ?token=| S
-  S --> IDB[(内部数据库<br/>Postgres / MySQL)]
+  S --> IDB[(内部数据库<br/>SQLite / Postgres / MySQL)]
   S --> C[(缓存<br/>内存 / Redis)]
   S -->|连接池| UDB[(用户数据库<br/>PG, MySQL, MSSQL, ...)]
   S -->|SSH 隧道| UDB
@@ -25,7 +25,7 @@ flowchart LR
 | 部分 | 内容 |
 |---|---|
 | `main.go` | `main()`、`registerRoutes()` 及辅助函数。约 2,200 行，几乎全是路由注册。使用标准库 `http.ServeMux`。 |
-| `config/config.go` | 所有配置均来自环境变量。`DB_DRIVER` 只接受 `postgres` 或 `mysql`。 |
+| `config/config.go` | 所有配置均来自环境变量。`DB_DRIVER` 接受 `sqlite`、`postgres` 或 `mysql`。 |
 | `db/db.go` | 内部数据库连接；每次启动执行约 180 条 `CREATE TABLE IF NOT EXISTS` / `ALTER TABLE`；初始化角色与管理员。全局变量 `db.DB`。 |
 | `handlers/` | 每个功能一个文件，每个 handler 是返回 `http.HandlerFunc` 的函数。最大的文件：`docker.go`（112 KB）、`backup.go`（100 KB）、`mongodb.go`（58 KB）、`workflow_approval.go`（57 KB）。 |
 | `middleware/` | `InjectUserContext`（JWT → context）、`RequireAppPermission` / `RequireAnyAppPermission`、`RequireDbPermission`、CORS、安全响应头、recovery、限流、MFA 强制。 |
@@ -95,5 +95,5 @@ sequenceDiagram
 ## 部署
 
 - 多阶段 `Dockerfile`，以及 `deploy/compose/` 下多种 compose 变体（dev、prod、postgres、RDS MySQL/Postgres、Kafka、Cassandra）。
-- 最小配置：`DATABASE_URL`、`DB_DRIVER`、`JWT_SECRET`（≥32 字符）、`NIAS_ENCRYPTION_KEY`（恰好 32 字符）。`make secrets` 可生成这些值。
+- 最小配置：`DB_DRIVER` + `DATABASE_URL`（快速试用可用 SQLite）、`JWT_SECRET`（≥32 字符）、`NIAS_ENCRYPTION_KEY`（恰好 32 字符）。`make secrets` 可生成这些值。
 - 目前还没有 Helm chart，Nias 自身也没有 `/metrics`、`/livez`、`/readyz` 端点。

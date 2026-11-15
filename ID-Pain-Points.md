@@ -15,7 +15,7 @@ Rasa sakit dikelompokkan menurut siapa yang merasakannya.
 
 ## Operator (yang men-deploy dan menjaga Nias)
 
-- **README menyesatkan.** Mengikuti petunjuk SQLite membuat server gagal start (#248).
+- **Konfigurasi contoh tidak bisa start.** `.env.example` memakai `DB_PATH` yang tidak dibaca kode, jadi menyalinnya membuat server gagal start (#248, sudah diperbaiki).
 - **Tidak bisa diskalakan horizontal.** Dua replika berarti backup dan query terjadwal jalan dua kali, dan transaksi putus saat request pindah replika (#270).
 - **Tidak ada metrics dan probe.** Tidak ada `/metrics`, `/livez`, `/readyz` untuk Nias sendiri, dan belum ada Helm chart (#266, #271).
 - **Kunci enkripsi tidak bisa dirotasi.** Kalau `NIAS_ENCRYPTION_KEY` bocor, satu-satunya jalan adalah memasukkan ulang semua kredensial (#272).

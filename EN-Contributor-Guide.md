@@ -17,7 +17,7 @@ Need an internal database quickly? `deploy/compose/docker-compose.dev-postgres.y
 
 ## Traps to know about
 
-- **Don't use `DB_DRIVER=sqlite`** even though the README mentions it. The config validator only accepts `postgres` and `mysql` (#248).
+- **The internal DB can be `sqlite`, `postgres` or `mysql`.** The default `.env.example` uses SQLite (`DATABASE_URL=data.db`), which is the quickest way to start.
 - **`npm run lint` doesn't work yet** because ESLint isn't in `devDependencies` (#252). Use `npm run type-check` for now.
 - **There are two lockfiles** in `web/`. CI uses `npm ci`, so update `package-lock.json` (#253).
 - **Migrations**: new tables/columns are added in `server/db/db.go` as idempotent statements (`IF NOT EXISTS`). Make sure they're safe to run repeatedly.

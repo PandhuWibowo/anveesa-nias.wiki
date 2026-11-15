@@ -9,7 +9,7 @@
 flowchart LR
   B[ブラウザ<br/>Vue 3 SPA] -->|HTTPS + JWT| S[Nias サーバー<br/>Go net/http]
   B -->|WebSocket ?token=| S
-  S --> IDB[(内部 DB<br/>Postgres / MySQL)]
+  S --> IDB[(内部 DB<br/>SQLite / Postgres / MySQL)]
   S --> C[(キャッシュ<br/>メモリ / Redis)]
   S -->|接続プール| UDB[(ユーザーの DB<br/>PG, MySQL, MSSQL, ...)]
   S -->|SSH トンネル| UDB
@@ -25,7 +25,7 @@ flowchart LR
 | 部分 | 内容 |
 |---|---|
 | `main.go` | `main()`、`registerRoutes()`、ヘルパー。約 2,200 行で、ほぼすべてがルート登録。標準ライブラリの `http.ServeMux` を使用。 |
-| `config/config.go` | すべての設定を環境変数から読み込む。`DB_DRIVER` は `postgres` か `mysql` のみ。 |
+| `config/config.go` | すべての設定を環境変数から読み込む。`DB_DRIVER` は `sqlite`、`postgres`、`mysql` を受け付ける。 |
 | `db/db.go` | 内部 DB への接続。起動のたびに約 180 個の `CREATE TABLE IF NOT EXISTS` / `ALTER TABLE` を実行し、ロールと管理者を初期投入。グローバル変数 `db.DB`。 |
 | `handlers/` | 機能ごとに 1 ファイル。各ハンドラーは `http.HandlerFunc` を返す関数。大きいもの：`docker.go`（112 KB）、`backup.go`（100 KB）、`mongodb.go`（58 KB）、`workflow_approval.go`（57 KB）。 |
 | `middleware/` | `InjectUserContext`（JWT → context）、`RequireAppPermission` / `RequireAnyAppPermission`、`RequireDbPermission`、CORS、セキュリティヘッダー、recovery、レートリミッター、MFA の強制。 |
@@ -95,5 +95,5 @@ UI からの対話的トランザクション（BEGIN/COMMIT/ROLLBACK）はプ�
 ## デプロイ
 
 - マルチステージの `Dockerfile` と、`deploy/compose/` にある多数の compose バリエーション（dev、prod、postgres、RDS MySQL/Postgres、Kafka、Cassandra）。
-- 最低限の設定：`DATABASE_URL`、`DB_DRIVER`、`JWT_SECRET`（32 文字以上）、`NIAS_ENCRYPTION_KEY`（ちょうど 32 文字）。`make secrets` で生成できます。
+- 最低限の設定：`DB_DRIVER` + `DATABASE_URL`（お試しなら SQLite で可）、`JWT_SECRET`（32 文字以上）、`NIAS_ENCRYPTION_KEY`（ちょうど 32 文字）。`make secrets` で生成できます。
 - Helm chart はまだなく、Nias 自身の `/metrics`、`/livez`、`/readyz` エンドポイントもありません。

@@ -34,7 +34,7 @@
 | # | 发现 | Issue |
 |---|---|---|
 | 13 | 编译产物 `server/nias`（19 MB）被提交到了 git。 | #247 |
-| 14 | README 与 `.env.example` 称 SQLite 可作为内部数据库，但 `config.go` 会拒绝它。照 README 操作会导致服务无法启动。 | #248 |
+| 14 | `.env.example` 设置了没有任何代码读取的 `DB_PATH=data.db`，且缺少 `DB_DRIVER`，于是驱动默认为 `postgres`，服务拒绝启动（"DATABASE_URL is required"）。SQLite 本身可以正常使用。*已在 `.env.example` 中修复。* | #248 |
 | 15 | `npm run lint` 和 `make lint` 调用 ESLint，但 ESLint 与 Prettier **不在** `devDependencies` 中，也没有配置文件。lint 实际上不可用。 | #252 |
 | 16 | CI 只运行 `go test ./...` 和 `npm run build`，没有 `go vet`、`-race`、`govulncheck` 或 npm audit。 | #252 |
 | 17 | `web/` 同时有 `bun.lock` 和 `package-lock.json`，根目录还有一个 `package-lock.json`。它们已经出现过一次不同步（提交 `abb2cc3`）。 | #253 |

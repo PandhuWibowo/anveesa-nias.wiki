@@ -27,7 +27,7 @@
 | Issue | 标题 |
 |---|---|
 | #247 | 从仓库移除 19 MB 的二进制文件 |
-| #248 | 修正 SQLite 相关文档 |
+| #248 | 修复 `.env.example`，开箱即可启动（已完成） |
 | #252 | CI：vet、lint、race、govulncheck |
 | #253 | 统一一个 JS 包管理器 |
 | #254 | 前端测试（Vitest） |

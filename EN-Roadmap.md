@@ -27,7 +27,7 @@ Goal: contributors can move fast without fear of breaking things.
 | Issue | Title |
 |---|---|
 | #247 | Remove the 19 MB binary from the repo |
-| #248 | Fix the SQLite documentation |
+| #248 | Fix `.env.example` so it starts out of the box (done) |
 | #252 | CI: vet, lint, race, govulncheck |
 | #253 | One JS package manager |
 | #254 | Frontend tests (Vitest) |

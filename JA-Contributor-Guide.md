@@ -17,7 +17,7 @@ make dev                # バックエンド :8080 + フロントエンド :5173
 
 ## 知っておくべき落とし穴
 
-- **README に書かれていても `DB_DRIVER=sqlite` は使わないでください。** 設定のバリデーターは `postgres` と `mysql` しか受け付けません（#248）。
+- **内部 DB には `sqlite`、`postgres`、`mysql` を使えます。** デフォルトの `.env.example` は SQLite（`DATABASE_URL=data.db`）を使っており、最も手早く始められます。
 - **`npm run lint` はまだ動きません。** ESLint が `devDependencies` にないためです（#252）。当面は `npm run type-check` を使ってください。
 - **`web/` には lockfile が 2 つあります。** CI は `npm ci` を使うので、`package-lock.json` を更新してください（#253）。
 - **マイグレーション**：新しいテーブル/列は、冪等な文（`IF NOT EXISTS`）として `server/db/db.go` に追加します。繰り返し実行しても安全であることを確認してください。

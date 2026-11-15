@@ -9,7 +9,7 @@
 flowchart LR
   B[Browser<br/>Vue 3 SPA] -->|HTTPS + JWT| S[Nias server<br/>Go net/http]
   B -->|WebSocket ?token=| S
-  S --> IDB[(Internal DB<br/>Postgres / MySQL)]
+  S --> IDB[(Internal DB<br/>SQLite / Postgres / MySQL)]
   S --> C[(Cache<br/>Memory / Redis)]
   S -->|connection pool| UDB[(User databases<br/>PG, MySQL, MSSQL, ...)]
   S -->|SSH tunnel| UDB
@@ -25,7 +25,7 @@ A single Go binary serves the API **and** the SPA's static files (`web/dist`). N
 | Part | Contents |
 |---|---|
 | `main.go` | `main()`, `registerRoutes()`, helpers. ~2,200 lines, almost all route registration. Stdlib `http.ServeMux` router. |
-| `config/config.go` | All configuration from env vars. `DB_DRIVER` accepts only `postgres` or `mysql`. |
+| `config/config.go` | All configuration from env vars. `DB_DRIVER` accepts `sqlite`, `postgres` or `mysql`. |
 | `db/db.go` | Internal DB connection, ~180 `CREATE TABLE IF NOT EXISTS` / `ALTER TABLE` statements run on every boot, seeded roles and admin. Global `db.DB`. |
 | `handlers/` | One file per feature; each handler is a function returning `http.HandlerFunc`. Largest: `docker.go` (112 KB), `backup.go` (100 KB), `mongodb.go` (58 KB), `workflow_approval.go` (57 KB). |
 | `middleware/` | `InjectUserContext` (JWT → context), `RequireAppPermission` / `RequireAnyAppPermission`, `RequireDbPermission`, CORS, security headers, recovery, rate limiter, MFA enforcement. |
@@ -95,5 +95,5 @@ Main libraries: Vue 3.5, Vue Router 5, Vite 8, CodeMirror 6, Monaco (used in one
 ## Deployment
 
 - Multi-stage `Dockerfile`, plus many compose variants in `deploy/compose/` (dev, prod, postgres, RDS MySQL/Postgres, Kafka, Cassandra).
-- Minimum config: `DATABASE_URL`, `DB_DRIVER`, `JWT_SECRET` (≥32 chars), `NIAS_ENCRYPTION_KEY` (exactly 32 chars). `make secrets` generates them.
+- Minimum config: `DB_DRIVER` + `DATABASE_URL` (SQLite works for a quick trial), `JWT_SECRET` (≥32 chars), `NIAS_ENCRYPTION_KEY` (exactly 32 chars). `make secrets` generates them.
 - No Helm chart yet, and no `/metrics`, `/livez`, `/readyz` endpoints for Nias itself.

@@ -34,7 +34,7 @@
 | # | 発見 | Issue |
 |---|---|---|
 | 13 | ビルド済みバイナリ `server/nias`（19 MB）が git にコミットされている。 | #247 |
-| 14 | README と `.env.example` は SQLite を内部 DB として使えると説明しているが、`config.go` はそれを拒否する。README どおりに進めるとサーバーが起動しない。 | #248 |
+| 14 | `.env.example` はどこからも読まれない `DB_PATH=data.db` を設定し、`DB_DRIVER` がなかったため、ドライバーが `postgres` にフォールバックしてサーバーが起動しなかった（"DATABASE_URL is required"）。SQLite 自体は動作する。*`.env.example` で修正済み。* | #248 |
 | 15 | `npm run lint` と `make lint` は ESLint を呼ぶが、ESLint と Prettier は `devDependencies` に**なく**、設定ファイルもない。lint は事実上壊れている。 | #252 |
 | 16 | CI は `go test ./...` と `npm run build` しか実行しない。`go vet`、`-race`、`govulncheck`、npm audit がない。 | #252 |
 | 17 | `web/` に `bun.lock` と `package-lock.json` が両方あり、ルートにも `package-lock.json` がある。すでに一度ずれている（コミット `abb2cc3`）。 | #253 |

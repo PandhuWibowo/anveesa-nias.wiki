@@ -34,7 +34,7 @@ Ini jalur terpenting di produk, dan di sinilah bug paling serius berkumpul.
 | # | Temuan | Issue |
 |---|---|---|
 | 13 | Binary hasil build `server/nias` (19 MB) ter-commit di git. | #247 |
-| 14 | README dan `.env.example` menyebut SQLite sebagai internal DB, padahal `config.go` menolaknya. Server gagal start bagi yang mengikuti README. | #248 |
+| 14 | `.env.example` berisi `DB_PATH=data.db` yang tidak dibaca kode mana pun dan tidak punya `DB_DRIVER`, sehingga driver jatuh ke `postgres` dan server gagal start ("DATABASE_URL is required"). SQLite sendiri berfungsi. *Sudah diperbaiki di `.env.example`.* | #248 |
 | 15 | `npm run lint` dan `make lint` memanggil ESLint, tetapi ESLint dan Prettier **tidak ada** di `devDependencies` dan tidak ada file konfigurasinya. Perintah lint sebenarnya rusak. | #252 |
 | 16 | CI hanya menjalankan `go test ./...` dan `npm run build`. Tidak ada `go vet`, `-race`, `govulncheck`, atau audit npm. | #252 |
 | 17 | `web/` punya `bun.lock` dan `package-lock.json`; ada juga `package-lock.json` di root. Sudah pernah drift (commit `abb2cc3`). | #253 |
