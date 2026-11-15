@@ -1,3 +1,6 @@
+<!-- lang-bar -->
+🌐 [[English|EN-Contributor-Guide]] · **Bahasa Indonesia** · [[简体中文|ZH-Contributor-Guide]] · [[日本語|JA-Contributor-Guide]]
+
 # Panduan Kontributor
 
 ## Menjalankan secara lokal

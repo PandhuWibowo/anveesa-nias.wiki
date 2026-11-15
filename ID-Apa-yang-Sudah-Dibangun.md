@@ -1,3 +1,6 @@
+<!-- lang-bar -->
+🌐 [[English|EN-Whats-Built]] · **Bahasa Indonesia** · [[简体中文|ZH-Whats-Built]] · [[日本語|JA-Whats-Built]]
+
 # Apa yang Sudah Dibangun
 
 Navigasi Nias dibagi menjadi beberapa *place* di sidebar. Setiap place punya halaman yang tampil sebagai tab di atas panel konten. Semuanya didefinisikan di `web/src/navigation.ts` (`NAV_SECTIONS`). ⌘K membuka command palette untuk lompat ke halaman mana pun.

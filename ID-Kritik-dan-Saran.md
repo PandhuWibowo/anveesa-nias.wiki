@@ -1,3 +1,6 @@
+<!-- lang-bar -->
+🌐 [[English|EN-Critique-and-Recommendations]] · **Bahasa Indonesia** · [[简体中文|ZH-Critique-and-Recommendations]] · [[日本語|JA-Critique-and-Recommendations]]
+
 # Kritik dan Saran
 
 Kritik di sini ditujukan ke keputusan, bukan ke orang. Sebagian besar adalah harga wajar dari membangun cepat; sekarang saatnya membayar sebagian utangnya.

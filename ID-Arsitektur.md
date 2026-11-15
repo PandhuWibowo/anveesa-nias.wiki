@@ -1,3 +1,6 @@
+<!-- lang-bar -->
+🌐 [[English|EN-Architecture]] · **Bahasa Indonesia** · [[简体中文|ZH-Architecture]] · [[日本語|JA-Architecture]]
+
 # Arsitektur
 
 ## Gambaran besar
@@ -15,7 +18,7 @@ flowchart LR
   S -->|HTTP| X[Kafka, Redis, Mongo,<br/>ES, SLS, bucket, AI]
 ```
 
-Satu binary Go menyajikan API **dan** file statis SPA (`web/dist`). Tidak ada service terpisah, tidak ada message queue, tidak ada worker. Itu membuat deploy sangat sederhana (satu container + satu database), dengan konsekuensi dibahas di [[Kritik dan Saran|Kritik-dan-Saran]].
+Satu binary Go menyajikan API **dan** file statis SPA (`web/dist`). Tidak ada service terpisah, tidak ada message queue, tidak ada worker. Itu membuat deploy sangat sederhana (satu container + satu database), dengan konsekuensi dibahas di [[Kritik dan Saran|ID-Kritik-dan-Saran]].
 
 ## Backend (`server/`)
 

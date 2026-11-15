@@ -1,3 +1,6 @@
+<!-- lang-bar -->
+🌐 [[English|EN-Highlights]] · **Bahasa Indonesia** · [[简体中文|ZH-Highlights]] · [[日本語|JA-Highlights]]
+
 # Bagian Paling Menyenangkan
 
 Tidak semuanya soal utang. Ada beberapa bagian Nias yang desainnya bagus, enak dibaca, dan seru untuk dikembangkan. Kalau kamu kontributor baru dan ingin merasakan "jiwa" proyek ini, mulailah dari sini.

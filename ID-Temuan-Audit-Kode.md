@@ -1,3 +1,6 @@
+<!-- lang-bar -->
+🌐 [[English|EN-Code-Audit-Findings]] · **Bahasa Indonesia** · [[简体中文|ZH-Code-Audit-Findings]] · [[日本語|JA-Code-Audit-Findings]]
+
 # Temuan Audit Kode
 
 Catatan dari membaca kode pada November 2026 (commit `eb89414`). Setiap temuan menyebut lokasi file dan sudah dibuatkan issue. Temuan yang menyangkut keamanan dan bisa disalahgunakan **tidak** ditulis di sini; lihat bagian terakhir.

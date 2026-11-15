@@ -1,3 +1,6 @@
+<!-- lang-bar -->
+🌐 [[English|EN-Pain-Points]] · **Bahasa Indonesia** · [[简体中文|ZH-Pain-Points]] · [[日本語|JA-Pain-Points]]
+
 # Pain Points
 
 Rasa sakit dikelompokkan menurut siapa yang merasakannya.

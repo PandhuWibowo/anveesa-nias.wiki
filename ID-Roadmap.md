@@ -1,3 +1,6 @@
+<!-- lang-bar -->
+🌐 [[English|EN-Roadmap]] · **Bahasa Indonesia** · [[简体中文|ZH-Roadmap]] · [[日本語|JA-Roadmap]]
+
 # Roadmap
 
 Semua item di bawah sudah punya issue (#239–#288). Urutannya adalah usulan: **kokohkan dulu, baru perluas.**
