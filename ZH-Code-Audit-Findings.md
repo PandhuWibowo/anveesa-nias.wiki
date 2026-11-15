@@ -1,5 +1,5 @@
 <!-- lang-bar -->
-🌐 [[English|EN-Code-Audit-Findings]] · [[Bahasa Indonesia|ID-Temuan-Audit-Kode]] · **简体中文** · [[日本語|JA-Code-Audit-Findings]]
+🌐 [English](EN-Code-Audit-Findings) · [Bahasa Indonesia](ID-Temuan-Audit-Kode) · **简体中文** · [日本語](JA-Code-Audit-Findings)
 
 # 代码审计发现
 

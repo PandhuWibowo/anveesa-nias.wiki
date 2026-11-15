@@ -1,5 +1,5 @@
 <!-- lang-bar -->
-🌐 [[English|EN-Pain-Points]] · [[Bahasa Indonesia|ID-Pain-Points]] · **简体中文** · [[日本語|JA-Pain-Points]]
+🌐 [English](EN-Pain-Points) · [Bahasa Indonesia](ID-Pain-Points) · **简体中文** · [日本語](JA-Pain-Points)
 
 # 痛点
 

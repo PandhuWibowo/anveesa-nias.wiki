@@ -1,5 +1,5 @@
 <!-- lang-bar -->
-🌐 [[English|EN-Highlights]] · **Bahasa Indonesia** · [[简体中文|ZH-Highlights]] · [[日本語|JA-Highlights]]
+🌐 [English](EN-Highlights) · **Bahasa Indonesia** · [简体中文](ZH-Highlights) · [日本語](JA-Highlights)
 
 # Bagian Paling Menyenangkan
 

@@ -1,5 +1,5 @@
 <!-- lang-bar -->
-🌐 [[English|EN-Roadmap]] · [[Bahasa Indonesia|ID-Roadmap]] · [[简体中文|ZH-Roadmap]] · **日本語**
+🌐 [English](EN-Roadmap) · [Bahasa Indonesia](ID-Roadmap) · [简体中文](ZH-Roadmap) · **日本語**
 
 # ロードマップ
 

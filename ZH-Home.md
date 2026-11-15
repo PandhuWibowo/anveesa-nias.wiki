@@ -1,5 +1,5 @@
 <!-- lang-bar -->
-🌐 [[English|EN-Home]] · [[Bahasa Indonesia|ID-Beranda]] · **简体中文** · [[日本語|JA-Home]]
+🌐 [English](EN-Home) · [Bahasa Indonesia](ID-Beranda) · **简体中文** · [日本語](JA-Home)
 
 # Anveesa Nias Wiki
 
@@ -24,14 +24,14 @@
 
 ## 页面目录
 
-1. **[[已构建的功能|ZH-Whats-Built]]**：按侧边栏*板块*（place）分组的全部功能导览。
-2. **[[架构|ZH-Architecture]]**：后端、前端、权限、连接池与各项集成如今如何运作。
-3. **[[代码审计发现|ZH-Code-Audit-Findings]]**：阅读代码时发现的所有问题，附文件位置。
-4. **[[痛点|ZH-Pain-Points]]**：用户、运维人员和贡献者分别遇到的困难。
-5. **[[批评与建议|ZH-Critique-and-Recommendations]]**：值得批评之处以及改进建议。
-6. **[[亮点|ZH-Highlights]]**：值得骄傲的设计，以及最有趣、最适合扩展的部分。
-7. **[[路线图|ZH-Roadmap]]**：接下来要构建的内容，对应 issue #239–#288。
-8. **[[贡献者指南|ZH-Contributor-Guide]]**：本地运行项目以及需要注意的陷阱。
+1. **[已构建的功能](ZH-Whats-Built)**：按侧边栏*板块*（place）分组的全部功能导览。
+2. **[架构](ZH-Architecture)**：后端、前端、权限、连接池与各项集成如今如何运作。
+3. **[代码审计发现](ZH-Code-Audit-Findings)**：阅读代码时发现的所有问题，附文件位置。
+4. **[痛点](ZH-Pain-Points)**：用户、运维人员和贡献者分别遇到的困难。
+5. **[批评与建议](ZH-Critique-and-Recommendations)**：值得批评之处以及改进建议。
+6. **[亮点](ZH-Highlights)**：值得骄傲的设计，以及最有趣、最适合扩展的部分。
+7. **[路线图](ZH-Roadmap)**：接下来要构建的内容，对应 issue #239–#288。
+8. **[贡献者指南](ZH-Contributor-Guide)**：本地运行项目以及需要注意的陷阱。
 
 ## 一段话总结
 

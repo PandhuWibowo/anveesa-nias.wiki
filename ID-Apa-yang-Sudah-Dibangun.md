@@ -1,5 +1,5 @@
 <!-- lang-bar -->
-🌐 [[English|EN-Whats-Built]] · **Bahasa Indonesia** · [[简体中文|ZH-Whats-Built]] · [[日本語|JA-Whats-Built]]
+🌐 [English](EN-Whats-Built) · **Bahasa Indonesia** · [简体中文](ZH-Whats-Built) · [日本語](JA-Whats-Built)
 
 # Apa yang Sudah Dibangun
 

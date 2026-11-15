@@ -1,5 +1,5 @@
 <!-- lang-bar -->
-🌐 **English** · [[Bahasa Indonesia|ID-Pain-Points]] · [[简体中文|ZH-Pain-Points]] · [[日本語|JA-Pain-Points]]
+🌐 **English** · [Bahasa Indonesia](ID-Pain-Points) · [简体中文](ZH-Pain-Points) · [日本語](JA-Pain-Points)
 
 # Pain Points
 

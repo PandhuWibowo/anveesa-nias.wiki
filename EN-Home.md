@@ -1,5 +1,5 @@
 <!-- lang-bar -->
-🌐 **English** · [[Bahasa Indonesia|ID-Beranda]] · [[简体中文|ZH-Home]] · [[日本語|JA-Home]]
+🌐 **English** · [Bahasa Indonesia](ID-Beranda) · [简体中文](ZH-Home) · [日本語](JA-Home)
 
 # Anveesa Nias Wiki
 
@@ -24,14 +24,14 @@ This wiki is an honest record of the project: what has been built, how the archi
 
 ## Pages
 
-1. **[[What's Been Built|EN-Whats-Built]]**: a tour of every feature, grouped by sidebar *place*.
-2. **[[Architecture|EN-Architecture]]**: how the backend, frontend, permissions, connection pool and integrations work today.
-3. **[[Code Audit Findings|EN-Code-Audit-Findings]]**: everything found while reading the code, with file locations.
-4. **[[Pain Points|EN-Pain-Points]]**: what hurts for users, operators and contributors.
-5. **[[Critique and Recommendations|EN-Critique-and-Recommendations]]**: what deserves criticism and what to do about it.
-6. **[[Highlights|EN-Highlights]]**: the designs worth being proud of, and the most fun parts to extend.
-7. **[[Roadmap|EN-Roadmap]]**: what will be built, linked to issues #239–#288.
-8. **[[Contributor Guide|EN-Contributor-Guide]]**: running the project locally and the traps to know about.
+1. **[What's Been Built](EN-Whats-Built)**: a tour of every feature, grouped by sidebar *place*.
+2. **[Architecture](EN-Architecture)**: how the backend, frontend, permissions, connection pool and integrations work today.
+3. **[Code Audit Findings](EN-Code-Audit-Findings)**: everything found while reading the code, with file locations.
+4. **[Pain Points](EN-Pain-Points)**: what hurts for users, operators and contributors.
+5. **[Critique and Recommendations](EN-Critique-and-Recommendations)**: what deserves criticism and what to do about it.
+6. **[Highlights](EN-Highlights)**: the designs worth being proud of, and the most fun parts to extend.
+7. **[Roadmap](EN-Roadmap)**: what will be built, linked to issues #239–#288.
+8. **[Contributor Guide](EN-Contributor-Guide)**: running the project locally and the traps to know about.
 
 ## The one-paragraph summary
 

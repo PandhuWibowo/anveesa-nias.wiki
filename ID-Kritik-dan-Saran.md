@@ -1,5 +1,5 @@
 <!-- lang-bar -->
-🌐 [[English|EN-Critique-and-Recommendations]] · **Bahasa Indonesia** · [[简体中文|ZH-Critique-and-Recommendations]] · [[日本語|JA-Critique-and-Recommendations]]
+🌐 [English](EN-Critique-and-Recommendations) · **Bahasa Indonesia** · [简体中文](ZH-Critique-and-Recommendations) · [日本語](JA-Critique-and-Recommendations)
 
 # Kritik dan Saran
 

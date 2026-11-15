@@ -1,5 +1,5 @@
 <!-- lang-bar -->
-🌐 [[English|EN-Highlights]] · [[Bahasa Indonesia|ID-Bagian-Paling-Menyenangkan]] · [[简体中文|ZH-Highlights]] · **日本語**
+🌐 [English](EN-Highlights) · [Bahasa Indonesia](ID-Bagian-Paling-Menyenangkan) · [简体中文](ZH-Highlights) · **日本語**
 
 # ハイライト
 

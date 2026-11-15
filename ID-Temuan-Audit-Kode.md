@@ -1,5 +1,5 @@
 <!-- lang-bar -->
-🌐 [[English|EN-Code-Audit-Findings]] · **Bahasa Indonesia** · [[简体中文|ZH-Code-Audit-Findings]] · [[日本語|JA-Code-Audit-Findings]]
+🌐 [English](EN-Code-Audit-Findings) · **Bahasa Indonesia** · [简体中文](ZH-Code-Audit-Findings) · [日本語](JA-Code-Audit-Findings)
 
 # Temuan Audit Kode
 

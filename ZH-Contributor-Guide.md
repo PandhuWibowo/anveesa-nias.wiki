@@ -1,5 +1,5 @@
 <!-- lang-bar -->
-🌐 [[English|EN-Contributor-Guide]] · [[Bahasa Indonesia|ID-Panduan-Kontributor]] · **简体中文** · [[日本語|JA-Contributor-Guide]]
+🌐 [English](EN-Contributor-Guide) · [Bahasa Indonesia](ID-Panduan-Kontributor) · **简体中文** · [日本語](JA-Contributor-Guide)
 
 # 贡献者指南
 

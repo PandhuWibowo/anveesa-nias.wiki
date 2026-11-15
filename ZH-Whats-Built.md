@@ -1,5 +1,5 @@
 <!-- lang-bar -->
-🌐 [[English|EN-Whats-Built]] · [[Bahasa Indonesia|ID-Apa-yang-Sudah-Dibangun]] · **简体中文** · [[日本語|JA-Whats-Built]]
+🌐 [English](EN-Whats-Built) · [Bahasa Indonesia](ID-Apa-yang-Sudah-Dibangun) · **简体中文** · [日本語](JA-Whats-Built)
 
 # 已构建的功能
 

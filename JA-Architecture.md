@@ -1,5 +1,5 @@
 <!-- lang-bar -->
-🌐 [[English|EN-Architecture]] · [[Bahasa Indonesia|ID-Arsitektur]] · [[简体中文|ZH-Architecture]] · **日本語**
+🌐 [English](EN-Architecture) · [Bahasa Indonesia](ID-Arsitektur) · [简体中文](ZH-Architecture) · **日本語**
 
 # アーキテクチャ
 
@@ -18,7 +18,7 @@ flowchart LR
   S -->|HTTP| X[Kafka、Redis、Mongo、<br/>ES、SLS、バケット、AI]
 ```
 
-ひとつの Go バイナリが API **と** SPA の静的ファイル（`web/dist`）の両方を配信します。別サービスもメッセージキューもワーカーもありません。そのためデプロイは非常にシンプル（コンテナ 1 つ + データベース 1 つ）ですが、その代償については [[批評と提案|JA-Critique-and-Recommendations]] で扱います。
+ひとつの Go バイナリが API **と** SPA の静的ファイル（`web/dist`）の両方を配信します。別サービスもメッセージキューもワーカーもありません。そのためデプロイは非常にシンプル（コンテナ 1 つ + データベース 1 つ）ですが、その代償については [批評と提案](JA-Critique-and-Recommendations) で扱います。
 
 ## バックエンド（`server/`）
 

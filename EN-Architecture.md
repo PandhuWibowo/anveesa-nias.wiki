@@ -1,5 +1,5 @@
 <!-- lang-bar -->
-🌐 **English** · [[Bahasa Indonesia|ID-Arsitektur]] · [[简体中文|ZH-Architecture]] · [[日本語|JA-Architecture]]
+🌐 **English** · [Bahasa Indonesia](ID-Arsitektur) · [简体中文](ZH-Architecture) · [日本語](JA-Architecture)
 
 # Architecture
 
@@ -18,7 +18,7 @@ flowchart LR
   S -->|HTTP| X[Kafka, Redis, Mongo,<br/>ES, SLS, buckets, AI]
 ```
 
-A single Go binary serves the API **and** the SPA's static files (`web/dist`). No separate services, no message queue, no workers. That makes deployment very simple (one container + one database), with consequences discussed in [[Critique and Recommendations|EN-Critique-and-Recommendations]].
+A single Go binary serves the API **and** the SPA's static files (`web/dist`). No separate services, no message queue, no workers. That makes deployment very simple (one container + one database), with consequences discussed in [Critique and Recommendations](EN-Critique-and-Recommendations).
 
 ## Backend (`server/`)
 

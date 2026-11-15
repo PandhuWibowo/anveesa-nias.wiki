@@ -1,5 +1,5 @@
 <!-- lang-bar -->
-🌐 [[English|EN-Roadmap]] · **Bahasa Indonesia** · [[简体中文|ZH-Roadmap]] · [[日本語|JA-Roadmap]]
+🌐 [English](EN-Roadmap) · **Bahasa Indonesia** · [简体中文](ZH-Roadmap) · [日本語](JA-Roadmap)
 
 # Roadmap
 

@@ -1,5 +1,5 @@
 <!-- lang-bar -->
-🌐 [[English|EN-Architecture]] · [[Bahasa Indonesia|ID-Arsitektur]] · **简体中文** · [[日本語|JA-Architecture]]
+🌐 [English](EN-Architecture) · [Bahasa Indonesia](ID-Arsitektur) · **简体中文** · [日本語](JA-Architecture)
 
 # 架构
 
@@ -18,7 +18,7 @@ flowchart LR
   S -->|HTTP| X[Kafka、Redis、Mongo、<br/>ES、SLS、bucket、AI]
 ```
 
-一个 Go 二进制文件同时提供 API **和** SPA 静态文件（`web/dist`）。没有独立服务、没有消息队列、没有 worker。这让部署极其简单（一个容器 + 一个数据库），其代价在 [[批评与建议|ZH-Critique-and-Recommendations]] 中讨论。
+一个 Go 二进制文件同时提供 API **和** SPA 静态文件（`web/dist`）。没有独立服务、没有消息队列、没有 worker。这让部署极其简单（一个容器 + 一个数据库），其代价在 [批评与建议](ZH-Critique-and-Recommendations) 中讨论。
 
 ## 后端（`server/`）
 

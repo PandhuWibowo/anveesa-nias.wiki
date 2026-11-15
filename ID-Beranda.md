@@ -1,5 +1,5 @@
 <!-- lang-bar -->
-🌐 [[English|EN-Home]] · **Bahasa Indonesia** · [[简体中文|ZH-Home]] · [[日本語|JA-Home]]
+🌐 [English](EN-Home) · **Bahasa Indonesia** · [简体中文](ZH-Home) · [日本語](JA-Home)
 
 # Anveesa Nias Wiki
 
@@ -24,14 +24,14 @@ Wiki ini adalah catatan jujur tentang proyeknya: apa yang sudah dibangun, bagaim
 
 ## Daftar halaman
 
-1. **[[Apa yang Sudah Dibangun|ID-Apa-yang-Sudah-Dibangun]]**: tur semua fitur, dikelompokkan per *place* di sidebar.
-2. **[[Arsitektur|ID-Arsitektur]]**: bagaimana backend, frontend, permission, pool koneksi, dan integrasi bekerja hari ini.
-3. **[[Temuan Audit Kode|ID-Temuan-Audit-Kode]]**: apa saja yang saya temukan saat membaca kode, lengkap dengan lokasi file.
-4. **[[Pain Points|ID-Pain-Points]]**: apa yang menyakitkan bagi pengguna, operator, dan kontributor.
-5. **[[Kritik dan Saran|ID-Kritik-dan-Saran]]**: bagian yang perlu dikritisi dan apa yang saya sarankan.
-6. **[[Bagian Paling Menyenangkan|ID-Bagian-Paling-Menyenangkan]]**: desain yang patut dibanggakan dan seru untuk dikembangkan.
-7. **[[Roadmap|ID-Roadmap]]**: apa yang akan dibangun, terhubung ke issue #239–#288.
-8. **[[Panduan Kontributor|ID-Panduan-Kontributor]]**: menjalankan proyek secara lokal dan jebakan yang perlu diketahui.
+1. **[Apa yang Sudah Dibangun](ID-Apa-yang-Sudah-Dibangun)**: tur semua fitur, dikelompokkan per *place* di sidebar.
+2. **[Arsitektur](ID-Arsitektur)**: bagaimana backend, frontend, permission, pool koneksi, dan integrasi bekerja hari ini.
+3. **[Temuan Audit Kode](ID-Temuan-Audit-Kode)**: apa saja yang saya temukan saat membaca kode, lengkap dengan lokasi file.
+4. **[Pain Points](ID-Pain-Points)**: apa yang menyakitkan bagi pengguna, operator, dan kontributor.
+5. **[Kritik dan Saran](ID-Kritik-dan-Saran)**: bagian yang perlu dikritisi dan apa yang saya sarankan.
+6. **[Bagian Paling Menyenangkan](ID-Bagian-Paling-Menyenangkan)**: desain yang patut dibanggakan dan seru untuk dikembangkan.
+7. **[Roadmap](ID-Roadmap)**: apa yang akan dibangun, terhubung ke issue #239–#288.
+8. **[Panduan Kontributor](ID-Panduan-Kontributor)**: menjalankan proyek secara lokal dan jebakan yang perlu diketahui.
 
 ## Ringkasan dalam satu paragraf
 
